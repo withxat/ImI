@@ -148,11 +148,12 @@ test.describe('content negotiation, metadata, runtime, and shortcuts', () => {
 		expect(postBody).toContain('> **顺便一提，相关的争议也并不少**')
 		expect(postBody).not.toContain('<Accordion')
 
+		// No cookie or Accept-Language, like a search crawler: falls back to zh.
 		const resumeMd = await request.get('/resume', {
 			headers: { Accept: 'text/markdown' },
 		})
 		expect(resumeMd.status()).toBe(200)
-		expect(await resumeMd.text()).toContain('# Xat — Résumé')
+		expect(await resumeMd.text()).toContain('# Xat — 简历')
 
 		const missingMd = await request.get('/post/does-not-exist', {
 			headers: { Accept: 'text/markdown' },

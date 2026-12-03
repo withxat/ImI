@@ -2,7 +2,8 @@ export const LOCALES = ['en', 'zh', 'ja'] as const
 
 export type Locale = (typeof LOCALES)[number]
 
-export const DEFAULT_LOCALE: Locale = 'en'
+/** Fallback when there is no cookie or matching `Accept-Language`, as for search crawlers, so they index the zh originals. */
+export const DEFAULT_LOCALE: Locale = 'zh'
 
 /** Cookie for the UI locale (`en` | `zh` | `ja`). */
 export const LOCALE_COOKIE_NAME = 'imi_locale'
