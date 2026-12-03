@@ -48,6 +48,8 @@ const resume = defineCollection({
 		})),
 		education: z.array(z.object({
 			degree: z.string(),
+			/** Graduation year. */
+			graduated: z.number().int().optional(),
 			major: z.string(),
 			school: z.string().optional(),
 		})),

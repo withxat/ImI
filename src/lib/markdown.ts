@@ -336,7 +336,7 @@ export async function renderResumeMarkdown(locale: Locale): Promise<string> {
 
 	lines.push('', `## ${m.resume.sections.education}`, '')
 	for (const item of education) {
-		const parts = [item.degree, item.major, item.school].filter(Boolean)
+		const parts = [item.degree, item.school, item.major, item.graduated].filter(Boolean)
 		lines.push(`- ${parts.join(' · ')}`)
 	}
 
