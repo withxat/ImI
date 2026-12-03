@@ -344,7 +344,7 @@ const listClass = 'divide-y divide-border border-y border-border'
 												<TechList
 													class="
 														pt-1 font-mono text-xs text-muted-foreground
-														print:pt-0
+														print:break-before-avoid print:pt-0
 													"
 													items={project.stack}
 													variant="chips"
@@ -475,7 +475,10 @@ const listClass = 'divide-y divide-border border-y border-border'
 							{education.map(item => (
 								<li class={labelRowClass}>
 									<span class="text-xs text-muted-foreground">{item.degree}</span>
-									<span class="text-sm/6 text-foreground">{item.school ? `${item.major} · ${item.school}` : item.major}</span>
+									<span class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+										<span class="text-sm/6 text-foreground">{item.school ? `${item.school} · ${item.major}` : item.major}</span>
+										{item.graduated && <span class={railClass}>{item.graduated}</span>}
+									</span>
 								</li>
 							))}
 						</ul>

@@ -1,6 +1,6 @@
 role: デザインエンジニア · フロントエンドと AI プロダクト
 # One line: a folded scalar would join CJK lines with a space.
-summary: AI プロダクトのフロントエンドと、それを支えるサーバーサイドを書いています。ストリーミングチャットやエージェント設定画面から、テーマエディタや Figma プラグインまで担当。仕事の外では OSS や小さなツールを作っていて、このサイトもそのひとつです。
+summary: 大学の教育 AI チームのインフラグループで、AI プロダクトを支えるフロントエンドとデザインの基盤を作っています。代表作は、Figma プラグインとデザイントークンでデザインとコードを双方向に同期するテーマシステム。今後は AI プロダクトのインターフェース層、特にエージェントの組み込みと、会話の中でモデルが呼び出す UI に取り組みたいです。
 contact:
   - label: xat.sh
     href: https://xat.sh
@@ -13,7 +13,7 @@ experience:
   - organization: 華中師範大学
     role: デザインエンジニア
     start: 2024-05
-    summary: 大学の教育 AI チームでフロントエンドとデザイン実装を担当。複数プロダクトの立ち上げからリリース・保守まで手がけ、460 件以上の PR をマージ、同僚の PR を 150 件以上レビューしました。インターンのレビューや社内勉強会も担当。
+    summary: 大学の教育 AI チームのインフラグループで、テーマシステムやフィーチャーフラグ基盤などの共通基盤を作り、複数プロダクトのフロントエンドも立ち上げから保守まで担当。PR を 460 件以上マージ、同僚の PR を 150 件以上レビュー。インターンのレビューや社内勉強会も担当。
     projects:
       - name: 教育 AI エージェントプラットフォーム
         start: 2025-09
@@ -36,18 +36,18 @@ experience:
       - name: ReplayKit インタラクション記録・再生ライブラリ
         start: 2026-05
         end: 2026-05
-        summary: ブラウザやエディタでの操作を、録画ではなく構造化されたイベントとして記録し再生する。設計から実装まで一人で担当。
+        summary: ブラウザやエディタでの操作を、録画ではなく構造化イベントとして記録・再生する。再生データは検証でき、ドキュメントと一緒に保存できるので、デモや教材、エディタのチュートリアルに使える。設計から実装まで一人で担当。
         highlights:
-          - core、recorder、player、cursor、annotations、audio、platejs の 7 パッケージと、まとめて使える統合パッケージに分割。
+          - core、recorder、player、cursor、annotations、audio、platejs の 7 パッケージに分割し、@replaykit/replay として npm に公開。デモ用の Playground 付き。
           - 記録時に機密入力をマスク。プレーヤーはシークとステップ再生に対応し、Plate ドキュメントの中に再生できるブロックと手描きレイヤーを埋め込める。
         stack: [TypeScript, Turborepo, tsdown, Vitest, happy-dom, Plate.js]
       - name: フィーチャーフラグ・設定プラットフォーム
         start: 2024-05
         end: 2025-05
-        summary: テナント、環境、ロールごとに各プロダクトの機能を切り替える社内プラットフォーム。フロントエンドと第 2 世代のサーバーをゼロから構築。
+        summary: ConfigCat の代わりにセルフホストする社内プラットフォーム。テナント、環境、ロールごとに各プロダクトの機能を切り替える。フロントエンドと第 2 世代のサーバーをゼロから構築。
         highlights:
-          - フロントエンドは社内の monorepo で始め、のちに独立したリポジトリへ分離（コミットの 96%）。マルチテナント、ロール権限、操作ログ、フロントエンドのバージョン生成・デプロイ・ロールバック。アプリ自身がフラグを読んでルート、メニュー、ロールを切り替える。
-          - 第 2 世代のサーバー。NestJS と Prisma によるプロダクト、環境、フラグ、操作ログのサービス、論理削除、Docker と CI。テストを Jest から Vitest へ移行。
+          - フロントエンドは社内の monorepo で始め、のちに独立したリポジトリへ分離（コミットの 96%）。マルチテナント、ロール権限、操作ログ、フロントエンドのバージョン生成・デプロイ・ロールバック。2024 年 11 月の v3.0 で旧フロントエンド運用プラットフォームの機能を統合。アプリ自身がフラグを読んでルート、メニュー、ロールを切り替える。
+          - 第 2 世代のサーバー。NestJS と Prisma によるプロダクト、環境、フラグ、操作ログのサービス、論理削除、Docker と CI。テストを Jest から Vitest へ移行。2025 年 5 月に v0.1.0 をリリース。
         stack: [React, Ant Design, SWR, openapi-typescript, NestJS, Prisma, Vitest, Docker]
       - name: その他のプロジェクト
         start: 2024-10
@@ -152,7 +152,7 @@ skills:
   - group: フロントエンド
     items: [TypeScript, React, TanStack, Astro, Tailwind CSS, Vite, Module Federation]
   - group: インタラクションとデザイン
-    items: [Figma とプラグイン開発, デザイントークン, リッチテキストエディタ（Plate.js）, データ可視化（D3、ECharts）, モーション, アクセシビリティ]
+    items: [Figma とプラグイン開発, デザイントークン, リッチテキストエディタ（Plate.js）, データ可視化（D3、Chart.js）, モーション, アクセシビリティ]
   - group: AI プロダクト
     items: [AI SDK, MCP, エージェントワークフロー, ストリーミング ASR, WebRTC]
   - group: サーバーと開発基盤
@@ -162,4 +162,6 @@ skills:
 
 education:
   - degree: 学士
+    school: 中南林業科技大学
     major: 高度交通システム
+    graduated: 2023

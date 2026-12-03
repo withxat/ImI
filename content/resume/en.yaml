@@ -1,8 +1,9 @@
 role: Design Engineer · Frontend & AI products
 summary: >-
-  I build the frontend for AI products along with the backend code they rely on,
-  from streaming chat and agent interfaces to a theme editor and its Figma plugin.
-  Outside work I contribute to open source and build small tools; this site is part of that work too.
+  On the infra team of a university education AI group, I build the frontend and design infrastructure
+  behind several AI products. I went deepest on a theme system whose Figma plugin syncs mockups and code
+  through design tokens. Next I want to focus on the interface layer of AI products: how agents
+  embed in other products, and how models call up interactive UI in a chat.
 contact:
   - label: xat.sh
     href: https://xat.sh
@@ -15,7 +16,7 @@ experience:
   - organization: Central China Normal University
     role: Design Engineer
     start: 2024-05
-    summary: Frontend and design implementation on the university's education AI team. I took several products from initial setup through launch and ongoing maintenance, with 460+ merged PRs and 150+ teammate reviews, plus intern reviews and internal frontend intro talks.
+    summary: Frontend and design implementation on the infra team of the university's education AI group. I build shared infrastructure such as the theme system and the feature flag platform, and took the frontend of several products from initial setup through launch and ongoing maintenance, with 460+ merged PRs and 150+ teammate reviews, plus intern reviews and internal frontend intro talks.
     projects:
       - name: Education AI agent platform
         start: 2025-09
@@ -38,18 +39,18 @@ experience:
       - name: ReplayKit interaction replay library
         start: 2026-05
         end: 2026-05
-        summary: Records what happens in a browser or an editor as structured events and plays it back, instead of recording video. Designed and built alone.
+        summary: Records what happens in a browser or an editor as structured events and plays it back. Unlike a screen recording, the replay data can be inspected and saved with the document, for product demos, teaching flows, and editor tutorials. Designed and built alone.
         highlights:
-          - Split into seven packages (core, recorder, player, cursor, annotations, audio, platejs) plus one umbrella package.
+          - Split into seven packages (core, recorder, player, cursor, annotations, audio, platejs), bundled as @replaykit/replay on npm with a demo playground.
           - Masks sensitive input while recording; the player can seek and step; replayable blocks and a hand-drawn layer live inside Plate documents.
         stack: [TypeScript, Turborepo, tsdown, Vitest, happy-dom, Plate.js]
       - name: Feature flag and config platform
         start: 2024-05
         end: 2025-05
-        summary: The team's in-house platform for switching product features per tenant, environment, and role. I built the frontend and the second-generation server from scratch.
+        summary: The team's self-hosted alternative to ConfigCat, for switching product features per tenant, environment, and role. I built the frontend and the second-generation server from scratch.
         highlights:
-          - The frontend started in an internal monorepo and moved to its own repository (96% of its commits). Multi-tenancy, role permissions, audit logs, and generating, deploying, and rolling back frontend versions; the app reads its own flags to switch routes, menus, and roles.
-          - The second-generation server. NestJS and Prisma services for products, environments, flags, and audit logs, with soft delete, Docker, and CI; tests moved from Jest to Vitest.
+          - The frontend started in an internal monorepo and moved to its own repository (96% of its commits). Multi-tenancy, role permissions, audit logs, and generating, deploying, and rolling back frontend versions; v3.0 in November 2024 folded in the old frontend operations platform. The app reads its own flags to switch routes, menus, and roles.
+          - The second-generation server. NestJS and Prisma services for products, environments, flags, and audit logs, with soft delete, Docker, and CI; tests moved from Jest to Vitest. Released as v0.1.0 in May 2025.
         stack: [React, Ant Design, SWR, openapi-typescript, NestJS, Prisma, Vitest, Docker]
       - name: Other projects
         start: 2024-10
@@ -154,7 +155,7 @@ skills:
   - group: Frontend
     items: [TypeScript, React, TanStack, Astro, Tailwind CSS, Vite, Module Federation]
   - group: Interaction & design
-    items: [Figma and plugin development, Design tokens, Rich text editors (Plate.js), 'Data visualization (D3, ECharts)', Motion, Accessibility]
+    items: [Figma and plugin development, Design tokens, Rich text editors (Plate.js), 'Data visualization (D3, Chart.js)', Motion, Accessibility]
   - group: AI products
     items: [AI SDK, MCP, Agent workflows, Streaming ASR, WebRTC]
   - group: Server & tooling
@@ -164,4 +165,6 @@ skills:
 
 education:
   - degree: Bachelor's
+    school: Central South University of Forestry and Technology
     major: Intelligent Transportation Systems
+    graduated: 2023

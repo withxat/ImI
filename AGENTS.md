@@ -180,7 +180,7 @@ Middleware (`src/middleware.ts`):
 
 1. Reads `?set_locale=` query param → sets cookie → redirects (303)
 2. Normalizes trailing slashes (308 redirect)
-3. Resolves locale from cookie, then `Accept-Language` header
+3. Resolves locale from cookie, then `Accept-Language` header, falling back to `zh` (`DEFAULT_LOCALE`), so crawlers that send neither index the Chinese originals
 4. Reads Cloudflare visitor geo from `request.cf.country`
 5. Content negotiation: serves Markdown (`src/lib/markdown.ts`, `x-markdown-tokens`, `Vary: Accept, Cookie, Accept-Language`) on `/`, `/post`, `/post/[slug]`, and `/resume` when the request explicitly prefers `Accept: text/markdown` over `text/html`; appends `Vary: Accept` to HTML responses on those routes
 6. Serves SSR HTML from the edge cache (`src/lib/edge-cache.ts`) when possible
